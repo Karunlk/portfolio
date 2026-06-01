@@ -316,8 +316,8 @@ class PortfolioApp {
         submitButton.disabled = true;
         
         try {
-            // Simulate form submission
-            await this.simulateFormSubmission(data);
+            // Send form submission
+            await this.sendFormSubmission(formData);
             
             // Success
             this.showFormMessage('Thank you! Your message has been sent successfully.', 'success');
@@ -325,6 +325,7 @@ class PortfolioApp {
             
         } catch (error) {
             // Error
+            console.error('Form submission error:', error);
             this.showFormMessage('Sorry, there was an error sending your message. Please try again.', 'error');
         } finally {
             // Reset button
@@ -333,14 +334,27 @@ class PortfolioApp {
         }
     }
 
-    simulateFormSubmission(data) {
-        return new Promise((resolve) => {
-            // Simulate network delay
-            setTimeout(() => {
-                console.log('Form submission data:', data);
-                resolve();
-            }, 1500);
+    async sendFormSubmission(formData) {
+        // Send form to formsubmit.co service (free, no backend required)
+        // This service automatically forwards submissions to the email address
+        // First submission will trigger a verification email to confirm the recipient
+        
+        const CONTACT_EMAIL = 'karunkodeti@gmail.com'; // Email from the contact section
+        const FORM_ENDPOINT = `https://formsubmit.co/ajax/${CONTACT_EMAIL}`;
+        
+        const response = await fetch(FORM_ENDPOINT, {
+            method: 'POST',
+            body: formData,
+            headers: {
+                'Accept': 'application/json'
+            }
         });
+        
+        if (!response.ok) {
+            throw new Error(`Form submission failed with status ${response.status}`);
+        }
+        
+        return response.json();
     }
 
     showFormMessage(message, type) {
