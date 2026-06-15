@@ -5,7 +5,7 @@ This repository is for my Personal Website/Webpage.
 The contact form is now fully functional and uses **formsubmit.co** service for email delivery.
 
 ### How it Works:
-1. When a visitor submits the contact form, their message is sent to `karunkodeti@gmail.com` via the formsubmit.co service
+1. When a visitor submits the contact form, their message is sent to `mymail@gmail.com` via the formsubmit.co service
 2. **On first submission**: An automatic verification email will be sent to the contact email to confirm it's working
 3. **After verification**: All future form submissions will be automatically delivered to the inbox
 4. The form includes client-side validation for Name, Email, and Message fields
