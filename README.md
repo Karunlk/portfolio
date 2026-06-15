@@ -12,7 +12,7 @@ The contact form is now fully functional and uses **formsubmit.co** service for 
 
 ### Setup Instructions (One-time):
 1. A visitor (or you) submits the contact form
-2. Check the email (karunkodeti@gmail.com) for a verification link from formsubmit.co
+2. Check the email for a verification link from formsubmit.co
 3. Click the link to verify
 4. Done! All future submissions will be delivered automatically
 
