@@ -3,311 +3,431 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Computer Science Student | Portfolio of algorithms, innovation, and technology projects">
-    <meta name="keywords" content="Computer Science, Algorithms, Digital Design, Innovation, Portfolio">
-    <title>Karun Lakshman - Computer Science Student</title>
+    <meta name="description" content="Karun Lakshman | Engineering student building systems, web apps, and practical side projects.">
+    <meta name="keywords" content="Karun Lakshman, portfolio, systems, web development, C, Linux, JavaScript, NIT Calicut">
+    <title>Karun Lakshman | Builder Mode</title>
     <link rel="icon" href="favicon.ico" type="image/x-icon">
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <!-- Navigation -->
-    <nav class="navbar" id="navbar">
-        <div class="nav-container">
-            <div class="nav-logo">
-                <a href="#home">Portfolio</a>
-            </div>
-            
-            <!-- Desktop Navigation -->
-            <ul class="nav-menu" id="nav-menu">
-                <li class="nav-item">
-                    <a href="#home" class="nav-link">Home</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#about" class="nav-link">About</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#skills" class="nav-link">Skills</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#education" class="nav-link">Education</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#projects" class="nav-link">Projects</a>
-                </li>
-                <li class="nav-item">
-                    <a href="#contact" class="nav-link">Contact</a>
-                </li>
-            </ul>
+    <div class="page-shell">
+        <nav class="navbar" id="navbar">
+            <div class="nav-container">
+                <a href="#home" class="nav-brand">karunlk</a>
 
-            <div class="nav-controls">
-                <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
-                    <span class="theme-icon">🌙</span>
+                <button
+                    class="menu-toggle"
+                    id="menu-toggle"
+                    type="button"
+                    aria-label="Open navigation"
+                    aria-expanded="false"
+                    aria-controls="nav-menu"
+                >
+                    <span class="menu-toggle__line"></span>
+                    <span class="menu-toggle__line"></span>
+                    <span class="menu-toggle__line"></span>
                 </button>
-                <div class="hamburger" id="hamburger">
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                    <span class="bar"></span>
-                </div>
-            </div>
-        </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section id="home" class="hero">
-        <div class="hero-container">
-            <div class="hero-content">
-                <h1 class="hero-title">Karun Lakshman</h1>
-                <h2 class="hero-subtitle">Computer Science Student</h2>
-                <p class="hero-tagline">Passionate about algorithms, innovation, and building the future through technology</p>
-                <div class="hero-buttons">
-                    <a href="#projects" class="nav-link">View Projects</a>
-                    <a href="#contact" class="nav-link">Contact Me</a>
+                <div class="nav-menu" id="nav-menu">
+                    <a href="#about" class="nav-link">About</a>
+                    <a href="#stack" class="nav-link">Stack</a>
+                    <a href="#projects" class="nav-link">Projects</a>
+                    <a href="#now" class="nav-link">Now</a>
+                    <a href="#contact" class="nav-link">Contact</a>
+                    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch color theme">
+                        <span class="theme-toggle__label">dark</span>
+                    </button>
                 </div>
             </div>
-            <div class="hero-background">
-                <div class="hero-shapes">
-                    <div class="shape shape-1"></div>
-                    <div class="shape shape-2"></div>
-                    <div class="shape shape-3"></div>
-                </div>
-            </div>
-        </div>
-    </section>
+        </nav>
 
-    <!-- About Section -->
-    <section id="about" class="section">
-        <div class="container">
-            <h2 class="section-title">About Me</h2>
-            <div class="about-content">
-                <div class="about-text">
-                    <p>Computer Science undergraduate student with a strong foundation in data structures, algorithms, and digital design. Passionate about technology innovation, academic excellence, and exploring the intersection of computer science and business innovation.</p>
-                    <p>My journey in computer science has been driven by curiosity and a desire to solve complex problems through elegant algorithms and innovative thinking. I thrive in academic environments where theoretical knowledge meets practical implementation.</p>
-                    <div class="about-highlights">
-                        <div class="highlight">
-                            <h4>Academic Focus</h4>
-                            <p>Data Structures & Algorithms</p>
+        <main>
+            <section id="home" class="hero section">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <p class="eyebrow">Engineering Student | Builder | Lifelong Learner</p>
+                        <div class="hero-title-block">
+                            <p class="hero-command">karun@portfolio:~$ ./introduce_yourself</p>
+                            <h1 class="hero-title">
+                                <span class="hero-title__static">I build things with</span>
+                                <span class="hero-title__typed" id="hero-typed-text">more curiosity than caution</span>
+                            </h1>
                         </div>
-                        <div class="highlight">
-                            <h4>Interests</h4>
-                            <p>Exploring Emerging Technologies</p>
+                        <p class="hero-summary">
+                            I am Karun Lakshman, a CS student at NIT Calicut working across systems,
+                            core CS, web products, and side projects that start as experiments and
+                            end up as something people can actually use.
+                        </p>
+
+                        <div class="hero-status">
+                            <span class="status-pill">learning DevOps + DSA</span>
+                            <span class="status-pill">building AI and edtech ideas</span>
+                            <span class="status-pill">open to collabs</span>
                         </div>
-                        <div class="highlight">
-                            <h4>Passion</h4>
-                            <p>Technology & Innovation</p>
+
+                        <div class="hero-actions">
+                            <a href="#projects" class="btn btn--primary">View Projects</a>
+                            <a href="https://github.com/Karunlk" class="btn btn--ghost" target="_blank" rel="noopener noreferrer">GitHub</a>
+                            <a href="mailto:karunkodeti@gmail.com" class="btn btn--ghost">Email</a>
                         </div>
                     </div>
-                </div>
-            </div>
-        </div>
-    </section>
 
-    <!-- Skills Section -->
-    <section id="skills" class="section section--bg">
-        <div class="container">
-            <h2 class="section-title">Skills & Expertise</h2>
-            <div class="skills-grid">
-                <div class="skill-category card">
-                    <h3>Programming Languages</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">C</span>
-                        <span class="skill-tag">JavaScript</span>
-                        <span class="skill-tag">HTML/CSS</span>
-                    </div>
-                </div>
-                <div class="skill-category card">
-                    <h3>Core CS Areas</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">Data Structures & Algorithms</span>
-                        <span class="skill-tag">App and Web Development</span>
-                    </div>
-                </div>
-                <div class="skill-category card">
-                    <h3>Tools & Technologies</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">Canva</span>
-                        <span class="skill-tag">Git</span>
-                        <span class="skill-tag">VS Code</span>
-                        <span class="skill-tag">AntiGravity</span>
-                    </div>
-                </div>
-                <div class="skill-category card">
-                    <h3>Areas of Interest</h3>
-                    <div class="skill-items">
-                        <span class="skill-tag">Tech & Science</span>
-                        <span class="skill-tag">FOSS</span>
-                        <span class="skill-tag">Prompting</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Education Section -->
-    <section id="education" class="section">
-        <div class="container">
-            <h2 class="section-title">Education</h2>
-            <div class="education-content">
-                <div class="education-main card">
-                    <h3>Bachelor of Technology in Computer Science</h3>
-                    <p class="education-institution">NIT Calicut</p>
-                    <span class="status status--success">Currently Enrolled</span>
-                    <div class="education-details">
-                        <h4>Key Coursework</h4>
-                        <ul class="coursework-list">
-                            <li>Data Structures and Algorithms</li>
-                            <li>Database Management Systems</li>
-                            <li>Systems programming</li>
-                        </ul>
-                        <h4>Achievements</h4>
-                        <ul class="achievements-list">
-                            <li>Academic Excellence</li>
-                            <li>Real-World Problem solving Projects</li>
-                            <li>Web Development</li>
-                        </ul>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Projects Section -->
-    <section id="projects" class="section section--bg">
-        <div class="container">
-            <h2 class="section-title">Projects Portfolio</h2>
-            <div class="projects-grid">
-                <div class="project-card card">
-                    <div class="project-header">
-                        <h3>Custom Char-Device driver</h3>
-                        <span class="project-category">Academic</span>
-                    </div>
-                    <p class="project-description">Implementation of a custom character device driver for Linux kernel with support for read and write operations.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">C</span>
-                        <span class="tech-tag">Linux Kernel</span>
-                    </div>
-                </div>
-
-                <div class="project-card card">
-                    <div class="project-header">
-                        <h3>IFRMS</h3>
-                        <span class="project-category">Academic</span>
-                    </div>
-                    <p class="project-description">Integrated Fitness and Resource Management System</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">SQL</span>
-                        <span class="tech-tag">Web Development</span>
-                        <span class="tech-tag">DBMS</span>
-                    </div>
-                </div>
-
-                <div class="project-card card">
-                    <div class="project-header">
-                        <h3>Personal Portfolio</h3>
-                        <span class="project-category">Personal</span>
-                    </div>
-                    <p class="project-description">A personal portfolio website showcasing my projects, skills, and experience. </p>
-                    <div class="project-tech">
-                        <span class="tech-tag">C</span>
-                        <span class="tech-tag">Data Structures</span>
-                        <span class="tech-tag">Algorithms</span>
-                    </div>
-                </div>
-
-                <div class="project-card card">
-                    <div class="project-header">
-                        <h3>Gamedot</h3>
-                        <span class="project-category">Club</span>
-                    </div>
-                    <p class="project-description">Development of a game platform by the FOSSCELL club.</p>
-                    <div class="project-tech">
-                        <span class="tech-tag">Game Development</span>
-                        <span class="tech-tag">Web Development</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Activities Section -->
-    <section id="activities" class="section">
-        <div class="container">
-            <h2 class="section-title">Activities & Interests</h2>
-            <div class="activities-grid">
-                <div class="activity-item">
-                    <h4>Algorithm Implementation and Optimization</h4>
-                    <p>Continuous exploration of efficient algorithm design and implementation techniques.</p>
-                </div>
-                <div class="activity-item">
-                    <h4>FOSSCELL Activities</h4>
-                    <p>Participating in and contributing to various open-source initiatives and club activities.</p>
-                </div>
-                <div class="activity-item">
-                    <h4>Academic Project Development</h4>
-                    <p>Leading and participating in collaborative academic research projects.</p>
-                </div>
-                <div class="activity-item">
-                    <h4>solving real-world problems</h4>
-                    <p>Applying computational thinking and technical skills to address practical challenges.</p>
-                </div>
-                <div class="activity-item">
-                    <h4>Technology Learning and Research</h4>
-                    <p>Staying current with emerging technologies and computer science trends.</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Section -->
-    <section id="contact" class="section section--bg">
-        <div class="container">
-            <h2 class="section-title">Get In Touch</h2>
-            <div class="contact-content">
-                <div class="contact-info">
-                    <h3>Let's Connect</h3>
-                    <p>I'm always interested in discussing technology, algorithms, and innovation opportunities. Feel free to reach out!</p>
-                    <div class="contact-details">
-                        <div class="contact-item">
-                            <strong>Email:</strong> karunkodeti@gmail.com
+                    <div class="terminal card">
+                        <div class="terminal__topbar">
+                            <span></span>
+                            <span></span>
+                            <span></span>
                         </div>
-                        <div class="contact-item">
-                            <strong>Location:</strong> India
+                        <div class="terminal__body">
+                            <p class="terminal__prompt">karun@portfolio:~$ whoami</p>
+                            <p class="terminal__output">B.Tech CSE student at NIT Calicut</p>
+
+                            <p class="terminal__prompt">karun@portfolio:~$ ./focus --current</p>
+                            <p class="terminal__output" id="terminal-output">building ideas... compiling... done</p>
+
+                            <div class="terminal__tabs" role="tablist" aria-label="Terminal views">
+                                <button class="terminal__tab active" type="button" data-terminal-view="stack">stack</button>
+                                <button class="terminal__tab" type="button" data-terminal-view="projects">projects</button>
+                                <button class="terminal__tab" type="button" data-terminal-view="now">now</button>
+                            </div>
+
+                            <div class="terminal__panel active" data-terminal-panel="stack">
+                                <p><span class="prompt-symbol">></span> C / C++ / Linux / Bash</p>
+                                <p><span class="prompt-symbol">></span> JavaScript / SQL / Git / GitHub</p>
+                                <p><span class="prompt-symbol">></span> Figma / web interfaces / system thinking</p>
+                            </div>
+
+                            <div class="terminal__panel" data-terminal-panel="projects">
+                                <p><span class="prompt-symbol">></span> Char-device-driver</p>
+                                <p><span class="prompt-symbol">></span> IFRMS</p>
+                                <p><span class="prompt-symbol">></span> billing-system-project</p>
+                            </div>
+
+                            <div class="terminal__panel" data-terminal-panel="now">
+                                <p><span class="prompt-symbol">></span> sharpening DevOps and core CS</p>
+                                <p><span class="prompt-symbol">></span> sketching AI and edtech ideas</p>
+                                <p><span class="prompt-symbol">></span> always up for project feedback</p>
+                            </div>
                         </div>
                     </div>
                 </div>
-                <div class="contact-form-container">
-                    <form class="contact-form" id="contact-form">
-                        <div class="form-group">
-                            <label for="name" class="form-label">Name</label>
-                            <input type="text" id="name" name="name" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="email" class="form-label">Email</label>
-                            <input type="email" id="email" name="email" class="form-control" required>
-                        </div>
-                        <div class="form-group">
-                            <label for="message" class="form-label">Message</label>
-                            <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
-                        </div>
-                        <button type="submit" class="btn btn--primary btn--full-width">Send Message</button>
-                    </form>
-                </div>
-            </div>
-        </div>
-    </section>
+            </section>
 
-    <!-- Footer -->
-    <footer class="footer">
-        <div class="container">
-            <div class="footer-content">
-                <p>&copy; 2025 KARUN LAKSHMAN. All rights reserved.</p>
-                <div class="social-links">
+            <section id="about" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="section-kicker">01 / about</p>
+                        <h2>About me</h2>
+                    </div>
+
+                    <div class="about-grid">
+                        <article class="card info-card">
+                            <p>
+                                I am a B.Tech CSE student at NIT Calicut, and I usually learn by building.
+                                If something looks interesting, I would rather open it up, break it a little,
+                                and understand how it works than just read about it once and move on.
+                            </p>
+                            <p>
+                                Most of my interest sits somewhere between core CS, systems-level work,
+                                practical web products, and strange side ideas that feel useful enough to chase.
+                                I like work that makes me think clearly, build carefully, and learn something real.
+                            </p>
+                        </article>
+
+                        <article class="card info-card info-card--grid">
+                            <div>
+                                <span class="mini-label">base</span>
+                                <p>NIT Calicut</p>
+                            </div>
+                            <div>
+                                <span class="mini-label">mode</span>
+                                <p>builder + learner + occasional overthinker</p>
+                            </div>
+                            <div>
+                                <span class="mini-label">interests</span>
+                                <p>systems, web apps, AI tools, edtech, open collaboration</p>
+                            </div>
+                            <div>
+                                <span class="mini-label">approach</span>
+                                <p>learn fundamentals, ship projects, repeat</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="stack" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="section-kicker">02 / stack</p>
+                        <h2>Tech I have been working with.</h2>
+                    </div>
+
+                    <div class="stack-grid">
+                        <article class="card stack-card">
+                            <h3>Systems + Core</h3>
+                            <div class="chip-group">
+                                <span class="chip">C</span>
+                                <span class="chip">C++</span>
+                                <span class="chip">Linux</span>
+                                <span class="chip">Bash</span>
+                                <span class="chip">DSA</span>
+                                <span class="chip">Core CS</span>
+                            </div>
+                        </article>
+
+                        <article class="card stack-card">
+                            <h3>Web + Product</h3>
+                            <div class="chip-group">
+                                <span class="chip">JavaScript</span>
+                                <span class="chip">HTML</span>
+                                <span class="chip">CSS</span>
+                                <span class="chip">SQL</span>
+                                <span class="chip">UI Work</span>
+                                <span class="chip">Figma</span>
+                            </div>
+                        </article>
+
+                        <article class="card stack-card">
+                            <h3>Workflow</h3>
+                            <div class="chip-group">
+                                <span class="chip">Git</span>
+                                <span class="chip">GitHub</span>
+                                <span class="chip">Project Iteration</span>
+                                <span class="chip">Shipped Side Projects</span>
+                                <span class="chip">Collaboration</span>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="projects" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="section-kicker">03 / projects</p>
+                        <h2>Public work with actual repos behind it.</h2>
+                    </div>
+
+                    <div class="project-filters" aria-label="Project filters">
+                        <button class="filter-chip active" type="button" data-filter="all">all</button>
+                        <button class="filter-chip" type="button" data-filter="systems">systems</button>
+                        <button class="filter-chip" type="button" data-filter="web">web</button>
+                        <button class="filter-chip" type="button" data-filter="product">product</button>
+                    </div>
+
+                    <div class="projects-grid">
+                        <article class="card project-card" data-category="systems">
+                            <div class="project-head">
+                                <div>
+                                    <p class="project-type">systems</p>
+                                    <h3>Char-device-driver</h3>
+                                </div>
+                                <span class="project-state">public repo</span>
+                            </div>
+                            <p class="project-copy">
+                                A custom character device driver in C for Linux, built around low-level
+                                read and write handling rather than high-level abstractions.
+                            </p>
+                            <div class="chip-group">
+                                <span class="chip">C</span>
+                                <span class="chip">Linux Kernel</span>
+                                <span class="chip">Systems Programming</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karunlk/Char-device-driver" target="_blank" rel="noopener noreferrer">repo</a>
+                            </div>
+                        </article>
+
+                        <article class="card project-card" data-category="web">
+                            <div class="project-head">
+                                <div>
+                                    <p class="project-type">web app</p>
+                                    <h3>IFRMS</h3>
+                                </div>
+                                <span class="project-state">public repo</span>
+                            </div>
+                            <p class="project-copy">
+                                A web application for integrated fitness and resource management for gyms,
+                                built as a more complete application than a simple static UI.
+                            </p>
+                            <div class="chip-group">
+                                <span class="chip">JavaScript</span>
+                                <span class="chip">SQL</span>
+                                <span class="chip">DBMS</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karunlk/IFRMS" target="_blank" rel="noopener noreferrer">repo</a>
+                            </div>
+                        </article>
+
+                        <article class="card project-card" data-category="product web">
+                            <div class="project-head">
+                                <div>
+                                    <p class="project-type">product</p>
+                                    <h3>billing-system-project</h3>
+                                </div>
+                                <span class="project-state">live frontend</span>
+                            </div>
+                            <p class="project-copy">
+                                A billing and POS-style website for small food stalls and businesses,
+                                with a deployed frontend and a backend still being pushed forward.
+                            </p>
+                            <div class="chip-group">
+                                <span class="chip">HTML</span>
+                                <span class="chip">POS</span>
+                                <span class="chip">Small Business Workflow</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karunlk/billing-system-project" target="_blank" rel="noopener noreferrer">repo</a>
+                                <a href="https://billing-system-tau.vercel.app" target="_blank" rel="noopener noreferrer">demo</a>
+                            </div>
+                        </article>
+
+                        <article class="card project-card" data-category="web">
+                            <div class="project-head">
+                                <div>
+                                    <p class="project-type">portfolio</p>
+                                    <h3>Karun-Lakshman.github.io</h3>
+                                </div>
+                                <span class="project-state">github pages</span>
+                            </div>
+                            <p class="project-copy">
+                                This site itself, rebuilt around the same terminal-inspired, builder-first
+                                tone used in my GitHub profile README.
+                            </p>
+                            <div class="chip-group">
+                                <span class="chip">HTML</span>
+                                <span class="chip">CSS</span>
+                                <span class="chip">JavaScript</span>
+                                <span class="chip">GitHub Pages</span>
+                            </div>
+                            <div class="project-links">
+                                <a href="https://github.com/Karunlk/Karun-Lakshman.github.io" target="_blank" rel="noopener noreferrer">repo</a>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="now" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="section-kicker">04 / now</p>
+                        <h2>What I am pushing on right now.</h2>
+                    </div>
+
+                    <div class="now-grid">
+                        <article class="card now-card">
+                            <span class="mini-label">current loop</span>
+                            <ul class="bullet-list">
+                                <li>Sharpening fundamentals in DevOps, DSA, and core CS concepts.</li>
+                                <li>Sketching app ideas across AI tools and edtech.</li>
+                                <li>Turning side-project ideas into real shipped code.</li>
+                                <li>Open to collabs, study groups, and project feedback.</li>
+                            </ul>
+                        </article>
+
+                        <article class="card now-card quote-card">
+                            <p class="quote-card__line">cd /home/karunlk</p>
+                            <p class="quote-card__line">./learn.sh --mode=nonstop</p>
+                            <p class="quote-card__line quote-card__line--accent">status: building</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <section id="contact" class="section">
+                <div class="container">
+                    <div class="section-heading">
+                        <p class="section-kicker">05 / contact</p>
+                        <h2>Reach out directly or drop a note.</h2>
+                    </div>
+
+                    <div class="contact-grid">
+                        <article class="card contact-card">
+                            <p class="contact-intro">
+                                Best for project discussions, collaboration, or feedback on anything I am building.
+                            </p>
+                            <div class="contact-links">
+                                <a href="mailto:karunkodeti@gmail.com" class="social-link" aria-label="Send an email to Karun Lakshman">
+                                    <span class="social-link__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" role="img">
+                                            <path d="M3 6.75h18v10.5H3z" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                            <path d="M4.5 8.25 12 13.5l7.5-5.25" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+                                        </svg>
+                                    </span>
+                                    <span class="social-link__label">Email</span>
+                                </a>
+                                <a href="https://github.com/Karunlk" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Visit Karun Lakshman on GitHub">
+                                    <span class="social-link__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" role="img">
+                                            <path d="M12 2.75a9.25 9.25 0 0 0-2.93 18.03c.46.09.62-.2.62-.45v-1.56c-2.51.55-3.04-1.06-3.04-1.06-.41-1.03-1-1.31-1-1.31-.82-.56.06-.55.06-.55.9.06 1.38.94 1.38.94.8 1.37 2.1.97 2.61.74.08-.58.31-.97.57-1.19-2-.23-4.1-1-4.1-4.46 0-.98.35-1.79.93-2.42-.09-.22-.4-1.15.09-2.39 0 0 .76-.24 2.49.92a8.58 8.58 0 0 1 4.54 0c1.73-1.16 2.49-.92 2.49-.92.49 1.24.18 2.17.09 2.39.58.63.93 1.44.93 2.42 0 3.47-2.11 4.23-4.13 4.45.32.28.61.83.61 1.67v2.48c0 .25.16.55.63.45A9.25 9.25 0 0 0 12 2.75Z" fill="currentColor"/>
+                                        </svg>
+                                    </span>
+                                    <span class="social-link__label">GitHub</span>
+                                </a>
+                                <a href="https://linkedin.com/in/karun-kodeti-861895347" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Visit Karun Lakshman on LinkedIn">
+                                    <span class="social-link__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" role="img">
+                                            <path d="M6.2 8.3A1.55 1.55 0 1 1 6.2 5.2a1.55 1.55 0 0 1 0 3.1ZM4.8 9.85h2.8v9.35H4.8Zm4.55 0H12v1.28h.04c.37-.7 1.28-1.44 2.63-1.44 2.81 0 3.33 1.85 3.33 4.26v5.25h-2.8v-4.65c0-1.11-.02-2.54-1.54-2.54-1.54 0-1.78 1.2-1.78 2.45v4.74H9.35Z" fill="currentColor"/>
+                                        </svg>
+                                    </span>
+                                    <span class="social-link__label">LinkedIn</span>
+                                </a>
+                                <a href="https://www.instagram.com/karun_lakshman_" class="social-link" target="_blank" rel="noopener noreferrer" aria-label="Visit Karun Lakshman on Instagram">
+                                    <span class="social-link__icon" aria-hidden="true">
+                                        <svg viewBox="0 0 24 24" role="img">
+                                            <rect x="4.25" y="4.25" width="15.5" height="15.5" rx="4.25" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                            <circle cx="12" cy="12" r="3.6" fill="none" stroke="currentColor" stroke-width="1.8"/>
+                                            <circle cx="17.2" cy="6.9" r="1.1" fill="currentColor"/>
+                                        </svg>
+                                    </span>
+                                    <span class="social-link__label">Instagram</span>
+                                </a>
+                            </div>
+                        </article>
+
+                        <article class="card contact-card">
+                            <form class="contact-form" id="contact-form">
+                                <input type="hidden" name="_subject" value="New portfolio message for Karun Lakshman">
+                                <input type="hidden" name="_captcha" value="false">
+                                <input type="hidden" name="_template" value="table">
+
+                                <div class="form-group">
+                                    <label for="name" class="form-label">name</label>
+                                    <input type="text" id="name" name="name" class="form-control" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="email" class="form-label">email</label>
+                                    <input type="email" id="email" name="email" class="form-control" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="message" class="form-label">message</label>
+                                    <textarea id="message" name="message" rows="5" class="form-control" required></textarea>
+                                </div>
+
+                                <button type="submit" class="btn btn--primary btn--full-width">send_message()</button>
+                            </form>
+                        </article>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <footer class="footer">
+            <div class="container footer-content">
+                <p>Built for GitHub Pages. Styled like a shell, not a brochure.</p>
+                <div class="footer-links">
                     <a href="https://github.com/Karunlk" target="_blank" rel="noopener noreferrer">GitHub</a>
-                    <a href="https://www.linkedin.com/in/karun-kodeti-861895347?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank" rel="noopener noreferrer">LinkedIn</a>
-                    <a href="https://www.instagram.com/karun_lakshman_?igsh=NWlwZmtqcjltaTN3" target="_blank" rel="noopener noreferrer">Instagram</a>
+                    <a href="mailto:karunkodeti@gmail.com">Email</a>
+                    <a href="#home">Top</a>
                 </div>
             </div>
-        </div>
-    </footer>
+        </footer>
+    </div>
 
     <script src="app.js"></script>
 </body>
